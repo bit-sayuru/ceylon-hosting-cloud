@@ -1,0 +1,701 @@
+:root {
+    --primary: #0d6efd;
+    --dark: #050505;
+    --card-bg: #111111;
+    --text-muted: #a0a0a0;
+}
+
+body {
+    background-color: var(--dark);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+.bg-glow {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at 50% 50%, rgba(13, 110, 253, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glass-nav {
+    background: rgba(5, 5, 5, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px 0;
+}
+
+/* --- Menu Button Styles --- */
+.navbar-nav .nav-item {
+    margin: 0 4px;
+}
+
+.navbar-nav .nav-link {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+    padding: 10px 22px !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #e0e0e0 !important;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active {
+    background: rgba(13, 110, 253, 0.15);
+    border-color: rgba(13, 110, 253, 0.5);
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.2);
+}
+
+@media (max-width: 991px) {
+    .navbar-nav .nav-item { margin: 5px 0; }
+    .navbar-nav .nav-link { text-align: center; }
+}
+/* ------------------------------- */
+
+.hero-section {
+    min-height: 100vh;
+    padding-top: 100px;
+    background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+}
+
+.premium-badge {
+    background: rgba(13, 110, 253, 0.1);
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    font-size: 0.85rem;
+    padding: 8px 20px;
+    letter-spacing: 1px;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #0d6efd, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.feature-card-new {
+    background: var(--card-bg);
+    padding: 40px 30px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.feature-card-new:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 35px rgba(13, 110, 253, 0.15);
+}
+
+.icon-box {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.premium-card {
+    background: var(--card-bg);
+    padding: 45px 35px;
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: 0.4s;
+}
+
+.featured-card {
+    border: 2px solid var(--primary);
+    background: linear-gradient(145deg, #111 0%, #0a192e 100%);
+    position: relative;
+    transform: scale(1.05);
+}
+
+.popular-tag {
+    position: absolute;
+    top: 25px; right: 25px;
+    background: var(--primary);
+    font-size: 0.65rem; font-weight: bold;
+    padding: 5px 15px; border-radius: 20px;
+}
+
+.price { font-size: 3.2rem; font-weight: 800; margin: 20px 0; }
+.price span { font-size: 1.1rem; color: var(--text-muted); font-weight: 400; }
+
+.package-features { list-style: none; padding: 0; margin-bottom: 35px; }
+.package-features li { margin-bottom: 15px; color: #ececec; font-size: 0.95rem; }
+.package-features i { color: var(--primary); margin-right: 12px; }
+
+.setup-card {
+    padding: 45px;
+    border-radius: 24px;
+    background: #0f0f0f;
+    border: 1px solid #222;
+}
+
+.glow-btn {
+    box-shadow: 0 8px 25px rgba(13, 110, 253, 0.3);
+}
+
+.py-100 { padding: 100px 0; }
+.section-title { font-size: 2.8rem; font-weight: 800; }
+.title-underline {
+    width: 70px; height: 5px; background: var(--primary);
+    margin-top: 20px; border-radius: 10px;
+}
+
+footer .social-links a {
+    font-size: 1.8rem; color: #fff; margin: 0 15px;
+    transition: 0.3s;
+}
+
+footer .social-links a:hover { color: var(--primary); transform: scale(1.2); }
+
+/* Reviews Card Style */
+.review-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(13, 110, 253, 0.5);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom FAQ Accordion */
+.accordion-custom .accordion-item {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+.accordion-custom .accordion-button {
+    background-color: transparent;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: none;
+    padding: 20px;
+}
+
+.accordion-custom .accordion-button:not(.collapsed) {
+    color: var(--primary);
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+.accordion-custom .accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-custom .accordion-body {
+    background-color: #0a0a0a;
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* React converted extra styles */
+.navbar-toggler:focus { box-shadow: none; }
+.text-light-50 { color: rgba(255,255,255,.72); }
+.plan-section-label {
+  color: var(--primary);
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+.contact-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.05);
+  border-radius: 28px;
+  padding: 45px 25px;
+}
+.floating-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+  color: white;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 10px 25px rgba(37,211,102,.35);
+  text-decoration: none;
+}
+.floating-whatsapp:hover { color: white; transform: translateY(-3px); }
+
+
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  padding: 2px;
+  box-shadow: 0 0 18px rgba(13,110,253,.35);
+}
+
+.hero-logo {
+  width: 135px;
+  height: 135px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  padding: 4px;
+  box-shadow: 0 0 35px rgba(13,110,253,.45);
+}
+
+@media (max-width: 576px) {
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+  }
+  .hero-logo {
+    width: 105px;
+    height: 105px;
+  }
+}
+
+
+/* Premium 3D animation upgrade */
+body {
+  overflow-x: hidden;
+}
+
+.bg-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(13,110,253,.25), transparent 28%),
+    radial-gradient(circle at 85% 10%, rgba(0,255,255,.14), transparent 26%),
+    radial-gradient(circle at 50% 90%, rgba(72,63,255,.22), transparent 32%);
+  animation: glowMove 9s ease-in-out infinite alternate;
+  z-index: -1;
+}
+
+@keyframes glowMove {
+  0% { transform: translate3d(0,0,0) scale(1); filter: hue-rotate(0deg); }
+  100% { transform: translate3d(0,-30px,0) scale(1.08); filter: hue-rotate(18deg); }
+}
+
+.hero-section {
+  perspective: 1200px;
+}
+
+.hero-section .container {
+  animation: heroEnter 1.15s ease both;
+  transform-style: preserve-3d;
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(45px) rotateX(12deg) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(0deg) scale(1);
+  }
+}
+
+.hero-logo {
+  animation: logoFloat3D 4s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+@keyframes logoFloat3D {
+  0%, 100% {
+    transform: translateY(0) rotateY(-7deg) rotateX(4deg);
+  }
+  50% {
+    transform: translateY(-16px) rotateY(7deg) rotateX(-4deg);
+  }
+}
+
+.gradient-text {
+  animation: gradientShift 3.5s ease infinite;
+  background-size: 220% 220%;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.feature-card-new,
+.premium-card,
+.setup-card,
+.review-card,
+.contact-card {
+  transform-style: preserve-3d;
+  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+  will-change: transform;
+}
+
+.feature-card-new:hover,
+.premium-card:hover,
+.setup-card:hover,
+.review-card:hover,
+.contact-card:hover {
+  transform: translateY(-14px) rotateX(7deg) rotateY(-6deg) scale(1.02);
+  box-shadow: 0 30px 80px rgba(13,110,253,.23);
+  border-color: rgba(13,110,253,.55) !important;
+}
+
+.icon-box {
+  animation: iconPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes iconPulse {
+  0%, 100% {
+    transform: translateZ(0) scale(1);
+    box-shadow: 0 0 0 rgba(13,110,253,0);
+  }
+  50% {
+    transform: translateZ(18px) scale(1.08);
+    box-shadow: 0 0 35px rgba(13,110,253,.35);
+  }
+}
+
+.glow-btn {
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+.glow-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent, rgba(255,255,255,.45), transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  animation: shine 2.6s infinite;
+}
+
+@keyframes shine {
+  0% { transform: translateX(-120%) skewX(-20deg); }
+  55%, 100% { transform: translateX(140%) skewX(-20deg); }
+}
+
+.premium-badge {
+  animation: badgePop 2.4s ease-in-out infinite;
+}
+
+@keyframes badgePop {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-6px) scale(1.04); }
+}
+
+.section-title {
+  animation: titleFade 1s ease both;
+}
+
+@keyframes titleFade {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.floating-whatsapp {
+  animation: whatsappBounce 2.5s ease-in-out infinite;
+}
+
+@keyframes whatsappBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.08); }
+}
+
+.navbar-brand {
+  transition: transform .25s ease;
+}
+
+.navbar-brand:hover {
+  transform: perspective(600px) rotateX(8deg) rotateY(-8deg) scale(1.04);
+}
+
+.brand-logo {
+  animation: navLogoSpinGlow 5s ease-in-out infinite;
+}
+
+@keyframes navLogoSpinGlow {
+  0%, 100% {
+    transform: rotateY(0deg);
+    box-shadow: 0 0 18px rgba(13,110,253,.35);
+  }
+  50% {
+    transform: rotateY(18deg);
+    box-shadow: 0 0 30px rgba(13,110,253,.65);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+.cube-scene {
+  width: 95px;
+  height: 95px;
+  perspective: 700px;
+}
+
+.cube {
+  width: 95px;
+  height: 95px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: rotateCube 8s linear infinite;
+}
+
+.cube-face {
+  position: absolute;
+  width: 95px;
+  height: 95px;
+  border: 1px solid rgba(255,255,255,.25);
+  background: linear-gradient(135deg, rgba(13,110,253,.85), rgba(0,212,255,.35));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border-radius: 16px;
+  box-shadow: inset 0 0 28px rgba(255,255,255,.12);
+}
+
+.cube-front { transform: translateZ(47.5px); }
+.cube-back { transform: rotateY(180deg) translateZ(47.5px); }
+.cube-right { transform: rotateY(90deg) translateZ(47.5px); }
+.cube-left { transform: rotateY(-90deg) translateZ(47.5px); }
+.cube-top { transform: rotateX(90deg) translateZ(47.5px); }
+.cube-bottom { transform: rotateX(-90deg) translateZ(47.5px); }
+
+@keyframes rotateCube {
+  from { transform: rotateX(-18deg) rotateY(0deg); }
+  to { transform: rotateX(-18deg) rotateY(360deg); }
+}
+
+
+/* Strong mobile responsive polish */
+@media (max-width: 991px) {
+  .glass-nav {
+    background: rgba(0, 0, 0, .92) !important;
+    backdrop-filter: blur(18px);
+  }
+
+  .navbar-collapse {
+    margin-top: 16px;
+    padding: 18px;
+    border-radius: 22px;
+    background: rgba(10, 15, 30, .96);
+    border: 1px solid rgba(255,255,255,.08);
+  }
+
+  .navbar-nav {
+    gap: 10px;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.04);
+  }
+
+  .navbar-nav .nav-link:hover {
+    background: rgba(13,110,253,.18);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: auto !important;
+    padding-top: 125px !important;
+    padding-bottom: 70px !important;
+  }
+
+  .hero-section .display-2 {
+    font-size: 2.55rem !important;
+    line-height: 1.08 !important;
+  }
+
+  .hero-section .lead {
+    font-size: 1rem !important;
+    padding: 0 10px;
+  }
+
+  .hero-logo {
+    width: 100px !important;
+    height: 100px !important;
+  }
+
+  .cube-scene {
+    width: 72px !important;
+    height: 72px !important;
+  }
+
+  .cube,
+  .cube-face {
+    width: 72px !important;
+    height: 72px !important;
+    font-size: 12px;
+    border-radius: 12px;
+  }
+
+  .cube-front { transform: translateZ(36px) !important; }
+  .cube-back { transform: rotateY(180deg) translateZ(36px) !important; }
+  .cube-right { transform: rotateY(90deg) translateZ(36px) !important; }
+  .cube-left { transform: rotateY(-90deg) translateZ(36px) !important; }
+  .cube-top { transform: rotateX(90deg) translateZ(36px) !important; }
+  .cube-bottom { transform: rotateX(-90deg) translateZ(36px) !important; }
+
+  .py-100 {
+    padding-top: 65px !important;
+    padding-bottom: 65px !important;
+  }
+
+  .section-title {
+    font-size: 2rem !important;
+    line-height: 1.18 !important;
+  }
+
+  .premium-card,
+  .feature-card-new,
+  .setup-card,
+  .review-card,
+  .contact-card {
+    padding: 26px 20px !important;
+    border-radius: 22px !important;
+  }
+
+  .premium-card:hover,
+  .feature-card-new:hover,
+  .setup-card:hover,
+  .review-card:hover,
+  .contact-card:hover {
+    transform: translateY(-8px) scale(1.01) !important;
+  }
+
+  .price {
+    font-size: 2.2rem !important;
+  }
+
+  .price span {
+    font-size: .9rem !important;
+  }
+
+  .package-features li {
+    font-size: .95rem !important;
+  }
+
+  .btn-lg {
+    width: 100%;
+    font-size: 1rem !important;
+    padding: 13px 20px !important;
+  }
+
+  .premium-badge {
+    font-size: .8rem !important;
+    white-space: normal;
+    line-height: 1.5;
+  }
+
+  .floating-whatsapp {
+    width: 54px !important;
+    height: 54px !important;
+    right: 16px !important;
+    bottom: 16px !important;
+    font-size: 27px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem !important;
+  }
+
+  .brand-logo {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .hero-section .display-2 {
+    font-size: 2.05rem !important;
+  }
+
+  .hero-section .lead {
+    font-size: .95rem !important;
+  }
+
+  .hero-logo {
+    width: 88px !important;
+    height: 88px !important;
+  }
+
+  .section-title {
+    font-size: 1.75rem !important;
+  }
+
+  .display-4 {
+    font-size: 2.1rem !important;
+  }
+
+  .plan-section-label {
+    text-align: center;
+    font-size: 1.25rem;
+  }
+
+  .icon-box {
+    width: 64px !important;
+    height: 64px !important;
+    font-size: 1.6rem !important;
+  }
+
+  .contact-card {
+    padding: 34px 18px !important;
+  }
+
+  .social-links a {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .footer {
+    padding-bottom: 85px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-brand span {
+    font-size: 1.05rem !important;
+  }
+
+  .hero-section .display-2 {
+    font-size: 1.85rem !important;
+  }
+
+  .price {
+    font-size: 1.9rem !important;
+  }
+}
